@@ -1,0 +1,5 @@
+{
+  "name": "NoteSlide Re-Editor",
+  "description": "Transform static NotebookLM slide decks into fully editable PowerPoint presentations. Our AI-powered engine extracts text, formulas, and layouts from PDF images using advanced OCR and spatial analysis.",
+  "requestFramePermissions": []
+}
